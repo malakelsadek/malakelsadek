@@ -7,7 +7,7 @@
  -->
 <div align="center">
 <img src="planet-left.svg" height="56" align="middle" />&nbsp;&nbsp;
-<a href="https://malakelsadek.github.io/3d-room-portfolio/"><img align="middle" src="https://img.shields.io/badge/view%203d%20portfolio-3A3F4B?style=for-the-badge&logoColor=white" /></a>
+<a href="https://malakelsadek.github.io/3d-room-portfolio/"><img align="middle" src="https://img.shields.io/badge/portfolio-3A3F4B?style=for-the-badge&logoColor=white" /></a>
 <a href="mailto:elsadek.malak@gmail.com"><img align="middle" src="https://img.shields.io/badge/email-3A3F4B?style=for-the-badge&logoColor=white" /></a>
 <a href="https://linkedin.com/in/malakelsadek"><img align="middle" src="https://img.shields.io/badge/linkedin-3A3F4B?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;
 <img src="planet-right.svg" height="56" align="middle" />
